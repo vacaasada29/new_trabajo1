@@ -1,0 +1,186 @@
+/* menu ubicacion */
+.content__ubicacion {
+  background-color: var(--primary-color-dark);
+  width: 100%;
+  min-height: 40px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: .5rem 1rem;
+  margin-top: 60px;
+}
+
+.content__ubicacion > div {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.content__ubicacion > div:nth-of-type(1) p {
+  color: var(--secundary-color);
+}
+
+.content__ubicacion > div:nth-of-type(1) i {
+  color: var(--secundary-color-dark);
+  font-size: 1.2rem;
+  margin-right: 5px;
+}
+
+.content__ubicacion > div:nth-of-type(1) span {
+  color: var(--secundary-color);
+  font-family: "montserrat-bold";
+  font-size: .9rem;
+}
+
+.content__ubicacion > div:nth-of-type(2) i {
+  color: var(--secundary-color);
+}
+
+@media screen and (max-width:810px) {
+  .content__ubicacion {
+    justify-content: space-between;
+  }
+
+  .content__ubicacion > div:nth-of-type(1) {
+    flex-direction: column;
+    gap: .3rem;
+  }
+}
+
+@media screen and (max-width:430px) {
+  .content__ubicacion {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+/* menu ubicacion end */
+
+/* menu navegacion */
+nav {
+  background-color: var(--primary-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  max-height: 60px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 300;
+}
+
+nav img {
+  max-width: 100%;
+  width: 50px;;
+  aspect-ratio: 1/1;
+}
+
+.menu-toggle {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: var(--secundary-color);
+  cursor: pointer;
+  display: none; /* solo visible en móvil */
+}
+
+.content__navegacion {
+  display: flex;
+}
+
+.nav__item {
+  display: flex;
+  gap: 1rem;
+}
+
+.nav__item > li {
+  position: relative;
+  list-style: none;
+}
+
+.nav__item > li a {
+  color: var(--secundary-color);
+  padding: 0.5rem 1rem;
+  display: block;
+}
+
+/* Submenús */
+.nav__item > li > ul {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: var(--secundary-color-dark);
+  border-radius: .3rem;
+  display: none;
+  flex-direction: column;
+  min-width: 150px;
+  overflow: hidden;
+  z-index: 800;
+}
+
+.nav__item > li > ul > li a {
+  padding: .8rem;
+  color: var(--secundary-color);
+}
+
+.nav__item > li > ul > li a:hover {
+  background-color: var(--secundary-color);
+  color: var(--secundary-color-dark);
+}
+
+/* Hover en desktop */
+.has-submenu:hover > ul {
+  display: flex;
+}
+
+.has-submenu.active > ul {
+  display: flex;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media screen and (max-width: 920px) {
+  .menu-toggle {
+    display: block;
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: var(--secundary-color);
+    cursor: pointer;
+    z-index: 200; /* asegura que el botón siempre se vea */
+  }
+
+  .content__navegacion {
+    position: absolute;
+    top: 100%;   /* debajo del nav */
+    left: 0;
+    background-color: var(--primary-color);
+    width: 100%;
+    display: none; /* oculto por defecto */
+    flex-direction: column;
+    padding: 1rem 0;
+    z-index: 100; /* asegura que el menú se vea encima del contenido */
+  }
+
+  .content__navegacion.active {
+    display: flex;
+  }
+
+  .nav__item {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .nav__item > li {
+    width: 100%;
+  }
+
+  .nav__item > li > ul {
+    position: static;
+    display: none;
+    width: 100%;
+  }
+
+  .nav__item > li.active > ul {
+    display: block;
+  }
+}
+

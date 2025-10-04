@@ -1,0 +1,129 @@
+body {
+  background-image: url(../img/fondo_estatico.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+header {
+  background: linear-gradient(90deg, var(--primary-color), 70%, transparent), url(../img/fondo-header.png);
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+  position: relative;
+  padding: 1rem;
+}
+
+header .contenedor > div:nth-of-type(1) {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+}
+
+header .contenedor > div:nth-of-type(1) h1 {
+  display: flex;
+  flex-direction: column;
+  color: var(--secundary-color);
+}
+
+header .contenedor > div:nth-of-type(1) span {
+  font-family: "montserrat-bold";
+}
+
+header .contenedor > div:nth-of-type(1) p {
+  color: var(--secundary-color);
+  font-family: "montserrat-bold";
+}
+
+header .contenedor > div:nth-of-type(1) > div {
+  display: flex;
+  gap: 1rem;
+}
+
+header .contenedor > div:nth-of-type(2) {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  bottom: 7%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+header .contenedor > div:nth-of-type(2) > div {
+  background-color: var(--secundary-color);
+  height: 120px;
+  max-width: 550px;
+  width: 550px;
+  border-radius: 2rem;
+  border: .5px solid #999;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem;
+}
+
+header .contenedor > div:nth-of-type(2) > div .emoji {
+  background-color: var(--primary-color-dark);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.emoji:hover {
+  animation: subir-icon infinite  alternate .5s;
+}
+
+header .contenedor > div:nth-of-type(2) > div .emoji i {
+  font-size: 2rem;
+  color: var(--secundary-color);
+}
+
+header .contenedor > div:nth-of-type(2) > div p:nth-of-type(1) {
+  color: var(--primary-color-dark);
+  font-family: "montserrat-bold";
+}
+
+header .contenedor > div:nth-of-type(2) > div p:nth-of-type(2) {
+  color: var(--primary-color);
+  text-transform: uppercase;
+}
+
+@media screen and (max-width:720px) {
+  header .contenedor > div:nth-of-type(2) {
+    width: 100%;
+    bottom: 4%;
+  }
+
+  header .contenedor > div:nth-of-type(2) > div {
+    max-width: 100%;
+    height: 80px;
+  }
+}
+
+@media screen and (max-width:580px) {
+    header .contenedor > div:nth-of-type(2) {
+      flex-direction: column;
+      bottom: 12%;
+    }
+}
+
+@media screen and (max-width:407px) {
+  header .contenedor > div:nth-of-type(1) > div {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  header .contenedor > div:nth-of-type(2) > div {
+    height: 40px;
+  }
+  
+  header .contenedor > div:nth-of-type(2) {
+    bottom: 9%;
+  }
+}

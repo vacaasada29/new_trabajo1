@@ -1,0 +1,46 @@
+.contact__presentacion {
+  position: relative;
+}
+
+.gradient {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(360deg, var(--primary-color),80%, rgba(0,0,0,0.5));
+  z-index: 10;
+}
+
+.contact__presentacion > div:nth-of-type(2) {
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 50vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 1rem;
+  background-image: url(../img/fondo-header.png);
+  position: relative;
+}
+
+.contact-info {
+  position: relative;
+  z-index: 20;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.contact__presentacion h2 {
+  color: var(--secundary-color-dark);
+}
+
+.contact__presentacion p {
+  color: var(--primary-color-dark);
+  text-align: center;
+}

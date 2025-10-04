@@ -1,0 +1,274 @@
+.contenedor__absoluto {
+  position: relative;
+  min-height: 110vh;
+  z-index: 100;
+}
+
+.contact__presentacion {
+  position: relative;
+}
+
+.gradient {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(360deg, var(--primary-color),80%, rgba(0,0,0,0.5));
+  z-index: 10;
+}
+
+.contact__presentacion > div:nth-of-type(2) {
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 50vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background-image: url(../img/fondo-header.png);
+  position: relative;
+}
+
+.contact-info {
+  position: relative;
+  z-index: 20;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: .5rem;
+}
+
+.contact__presentacion h2 {
+  color: var(--secundary-color-dark);
+  text-align: center;
+}
+
+.contact__presentacion p:nth-of-type(1) {
+  color: var(--primary-color-dark);
+  text-align: center;
+  font-family: "montserrat-regular";
+  font-size:clamp(1.125rem,2.4vw,1.375rem);
+}
+
+.contact__presentacion p:nth-of-type(2) {
+  color: #ededed;
+  max-width: 1100px;
+  text-align: center;
+}
+
+.content__servicios-adicionales {
+  min-height: 50vh;
+  background-color: var(--primary-color);
+  width: 100%;
+}
+
+#ocultar-servicios > div:nth-of-type(2) {
+  background-color: var(--primary-color);
+  padding: 2rem;
+}
+
+.servicios-adicionales {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  max-width: 1100px;
+  gap: 2rem;
+  margin: auto;
+}
+
+.servicios-adicionales > div {
+  width: 100%;
+  background-color: rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 1rem;
+  border-radius: 2rem;
+}
+
+.servicios-adicionales .content__img {
+  width: 100%;
+  aspect-ratio: 2/1;
+  border-radius: 1.5rem;
+  overflow: hidden;
+}
+
+.servicios-adicionales > div  img{
+  max-width: 100%;
+}
+
+.servicios-adicionales h2 {
+  color: var(--primary-color-dark);
+}
+
+.content__radiografia {
+  background-color: var(--primary-color);
+  width: 100%;
+  position: absolute;
+  inset: 0;
+  z-index: 50;
+}
+
+.content__radiografia > article {
+  display: flex;
+  padding: 4rem;
+}
+
+.content__radiografia > a {
+  position: absolute;
+  background-color: rgba(255,255,255,0.1);
+  border-radius: 50%;
+  color: var(--secundary-color);
+  height: 50px;
+  width: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.content__radiografia > a:nth-of-type(1) {
+  top: 50%;
+  left: .5rem;
+  transform: translateY(-50%);
+}
+
+.content__radiografia > a:nth-of-type(2) {
+  top: 50%;
+  right: .5rem;
+  transform: translateY(-50%);
+}
+
+.content__radiografia > a:nth-of-type(3) {
+  top: 1rem;
+  right: .5rem;
+  border: 1px solid var(--secundary-color);
+}
+
+.content__radiografia > a:hover,
+.content__radiografia > a:active {
+  background-color: rgba(255,255,255,0.2);
+}
+
+.content__radiografia > a:nth-of-type(3):hover {
+  background-color: rgba(255,0,0,.5);
+}
+
+.radiografia {
+  display: flex;
+  max-width: 1100px;
+  margin: auto;
+  align-items: center;
+  min-height: 100vh;
+  gap: 2rem;
+  background-color: var(--primary-color);
+}
+
+.radiografia hr {
+  width: 80px;
+  border-width: 2px;
+  border-color: var(--secundary-color-dark);
+  border-style: solid;
+}
+
+.radiografia p {
+  color: var(--secundary-color);
+  text-align: justify;
+}
+
+.radiografia > div {
+  max-width: 550px;
+  overflow: hidden;
+}
+
+.radiografia > div:nth-of-type(1) {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.radiografia > div:nth-of-type(2) {
+  height: 400px;
+  border-radius: 2rem;
+}
+
+.radiografia > div ul {
+  width: 400%;
+  height: 100%;
+  display: flex;
+  overflow: hidden;
+  animation: radiografia 20s linear infinite alternate;
+}
+
+.radiografia li {
+  width: 100%;
+  height: 100%;
+}
+
+.radiografia img {
+  max-width: 100%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@keyframes radiografia {
+  0% {margin-left: 0%;}
+  20% {margin-left: 0%;}
+
+  25% {margin-left: -100%;}
+  45% {margin-left: -100%;}
+
+  50% {margin-left: -200%;}
+  70% {margin-left: -200%;}
+
+  75% {margin-left: -300%;}
+  100% {margin-left: -300%;}
+}
+
+#ocultar-servicios {
+  position: absolute;
+  inset: 0;
+  z-index: 100;
+}
+
+#radiologia:target {
+  z-index: 500;
+}
+
+#laboratorio:target {
+  z-index: 500;
+}
+
+#tecnologia:target {
+  z-index: 500;
+}
+
+@media screen and (max-width:720px) {
+  .content__radiografia > article {
+    flex-direction: column;
+    gap: 4rem;
+    padding: 2rem;
+  }
+
+  .content__radiografia > a  {
+    width: 30px;
+    height: 30px;
+  }
+
+  .content__radiografia > a:nth-of-type(1){
+    left: 0;
+    top: 42%;
+  }
+
+  .content__radiografia > a:nth-of-type(2){
+    right: 0;
+    top: 42%;
+  }
+}

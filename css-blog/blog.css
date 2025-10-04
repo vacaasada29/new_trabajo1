@@ -1,0 +1,62 @@
+.contenedor__unti-notic {
+  min-height: 100vh;
+  background-color: var(--primary-color);
+}
+
+.contenedor__unti-notic .novedades {
+  max-width: 1100px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  padding: 2rem .5rem;
+  margin: auto;
+  gap: 1rem;
+}
+
+.contenedor__unti-notic .novedades > div {
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.2);
+  box-shadow: 0 0 20px rgba(255,255,255,.1);
+  padding: 1rem;
+  border-radius: 2rem;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contenedor__unti-notic .novedades > div > div {
+  border-radius: 1.5rem;
+  overflow: hidden;
+}
+
+.contenedor__unti-notic .novedades img {
+  max-width: 100%;
+  width: 100%;
+  aspect-ratio: 3/2;
+  object-fit: cover;
+}
+
+.contenedor__unti-notic .novedades .articulo-link {
+  background-color: var(--secundary-color-dark);
+  color: var(--secundary-color);
+  padding: .3rem;
+  border-radius: .8rem;
+}
+
+.contenedor__unti-notic .novedades a:nth-of-type(2) {
+  color: var(--primary-color-dark);
+}
+
+.contenedor__unti-notic .novedades p {
+  color: var(--secundary-color);
+}
+
+.contenedor__unti-notic .novedades a:nth-of-type(3) {
+  color: var(--secundary-color);
+  background-color: var(--primary-color-dark);
+  padding: .4rem .8rem;
+  border-radius: 2rem;
+  font-family: "montserrat-regular";
+}
